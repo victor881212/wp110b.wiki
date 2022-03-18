@@ -1,8 +1,6 @@
-<!doctype html>
 <html>
 
 <head>
-    <title>LinkToPage</title>
     <base href="https://victor881212.github.io/wp110b/homework/html/" target="_parent">
     <meta name="description" content="Web note">
     <meta name="keyword" content="html">
