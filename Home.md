@@ -8,7 +8,7 @@
 </head>
 
 <body>
-        < a href="https://victor881212.github.io/wp110b/homework/LinkToPage.html">作品連結</a>
+        <a href="https://victor881212.github.io/wp110b/homework/LinkToPage.html">作品連結</a>
 </body>
 
 </html>
